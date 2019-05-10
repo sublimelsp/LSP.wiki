@@ -18,3 +18,8 @@ TODO: Review https://github.com/Microsoft/language-server-protocol/blob/gh-pages
 * Incremental document sync
 * Workspace folders
 * Don't send didSave etc.
+
+
+#### 3.14
+
+* Support for signature label offsets
