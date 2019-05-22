@@ -18,7 +18,36 @@
 ### Issues
 
 https://github.com/tomv564/LSP/issues/294
-Argued: `$tr|` became `$$true` and `$env:U` becomes `$env:$env:USERPROFILE`
-Result: Optional support for textEdit.
+
+Problem: Powershell: `$tr|` became `$$true` and `$env:U` becomes `$env:$env:USERPROFILE`
+
+Solution: Optional support for extracting `replacement` from textEdit.
+
+https://github.com/tomv564/LSP/issues/368
+
+Problem: In clangd, ` co|` becomes `const`, dropping the leading space, because clangd adds leading spaces to `label`. 
+
+Solution: Use same value (label|insertText|textEdit) for both `trigger` and `replacement`.
+
+https://github.com/tomv564/LSP/issues/547
+
+Problem: (Pyls) `trigger` from insertText with snippet content makes for noisy completion UI.
+
+Solution: use filterText as preferred `trigger`, never `insertText`.
+`prefer_label_over_filter_text=False`
+
+
+https://github.com/tomv564/LSP/issues/536
+
+Problem: (Metals) replacement of `override def myFunction` when typing `def myF|`
+
+Solution: apply textEdit fully instead of extracting `replacement` from it.
+
+https://github.com/tomv564/LSP/pull/559
+
+Problem: Powershell `$Env:U|` becomes `USER` because `trigger` is filterText, need to set `prefer_label_over_filter_text` to True
+
+
+
 
 
