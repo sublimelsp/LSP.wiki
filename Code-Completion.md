@@ -15,7 +15,7 @@
 **textEdit:** Also can contain characters before the cursor. With Sublime's completion api, we do not apply textEdits but simply trim the relevant part for use in the `replacement` field.
 
 
-### Issues
+### History
 
 https://github.com/tomv564/LSP/issues/294
 
