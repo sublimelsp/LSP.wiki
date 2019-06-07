@@ -15,11 +15,14 @@ LSP aimed for minimal coverage around 3.0, and has not kept up with changes up t
 We should pick up new features that enjoy good language server support and make sense in Sublime Text.
 TODO: Review https://github.com/Microsoft/language-server-protocol/blob/gh-pages/specification.md#changeLog
 
-* Incremental document sync
 * Workspace folders
-* Don't send didSave etc.
 
 
 #### 3.14
 
 * Support for signature label offsets
+
+#### 3.0
+
+* Support for server setting TextDocumentSyncOptions (disabling didSave, etc.)
+* Incremental document sync
