@@ -22,6 +22,11 @@ TODO: Review https://github.com/Microsoft/language-server-protocol/blob/gh-pages
 
 * Support for signature label offsets
 
+
+#### 3.8
+
+* Code Action literals (DONE - https://github.com/tomv564/LSP/pull/567)
+
 #### 3.0
 
 * Support for server setting TextDocumentSyncOptions (disabling didSave, etc.)
