@@ -11,12 +11,9 @@ Development goals on LSP focus on these areas:
 
 ## Protocol compatibility
 
-LSP aimed for minimal coverage around 3.0, and has not kept up with changes up to 3.12.
-We should pick up new features that enjoy good language server support and make sense in Sublime Text.
-TODO: Review https://github.com/Microsoft/language-server-protocol/blob/gh-pages/specification.md#changeLog
+LSP is quite up-to-date with protocol features.
 
-* Workspace folders
-
+TODO: Make table of supported requests/notifications.
 
 #### 3.14
 
