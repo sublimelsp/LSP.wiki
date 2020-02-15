@@ -6,6 +6,11 @@
 
 **Completion detail:** VS Code has UI to present more details about a selected completion item. ST has no event to know which completion item is selected, so we cannot match this feature.
 
+### Sublime Text 4
+
+We now have sublime.CompletionList, a promise object allowing us to return completions asynchronously.
+We can also run commands as completions.
+
 ### Language Server Protocol
 
 **label:** If only present, can serve as both UI label and text to insert.
