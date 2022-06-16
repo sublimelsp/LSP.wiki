@@ -16,7 +16,7 @@
     - ❌ prefix filter textEdit
     - ✅ documentation (both static and from completionItem/resolve)
     - ✅ Run command after inserting completion
-    - ❌ insertReplaceEdit variant
+    - ❌ insertReplaceEdit [#1413](https://github.com/sublimelsp/LSP/issues/1413), [#1809](https://github.com/sublimelsp/LSP/pull/1809)
 - ✅ hover
 - ✅ signatureHelp
     - ❌ context
@@ -34,7 +34,8 @@
 - ✅ codeAction
     - ✅ resolve
 - ✅ codeLens (*only when backed by a helper package*)
-- ❌ documentLink
+- ✅ documentLink
+    - ✅ resolve
 - ✅ colorProvider
     - ❌ color picker [#1291](https://github.com/sublimelsp/LSP/issues/1291)
 - ✅ formatting
@@ -44,8 +45,12 @@
 - ✅ publishDiagnostics
 - ❌ foldingRange [sublimehq/sublime_text#3389](https://github.com/sublimehq/sublime_text/issues/3389)
 - ✅ selectionRange
-- ❌ semanticHighlighting [#887](https://github.com/sublimelsp/LSP/issues/887), [sublimehq/sublime_text#817](https://github.com/sublimehq/sublime_text/issues/817)
-- ❌ callHierarchy
+- ❌ linkedEditingRange
+- ❌ callHierarchy [#1429](https://github.com/sublimelsp/LSP/issues/1429)
+- ✅ semanticTokens ([sublimehq/sublime_text#817](https://github.com/sublimehq/sublime_text/issues/817))
+- ❌ typeHierarchy
+- ❌ inlineHint [#1746](https://github.com/sublimelsp/LSP/issues/1746)
+- ❌ diagnostic (Pull Diagnostics)
 
 ## Workspace Capabilities
 
@@ -58,13 +63,21 @@
 - ❌ didChangeWatchedFiles [#892](https://github.com/sublimelsp/LSP/issues/892), [sublimehq/sublime_text#2669](https://github.com/sublimehq/sublime_text/issues/2669)
 - ✅ symbol
 - ✅ executeCommand
+- ✅ workspaceFolders
+- ✅ configuration
+- ✅ semanticTokens (refresh)
+- ✅ codeLens (refresh)
+- ❌ fileOperations
+- ❌ inlayHint (refresh)
+- ❌ diagnostics (workspace diagnostic request)
 
 ## Window Capabilities
 
 - ✅ workDoneProgress
     - ✅ create
     - ❌ cancel
-- ✅ showMessage request additionalPropertiesSupport
+- ✅ showMessage
+- ✅ showDocument
 
 ## Dynamic Registration
 
