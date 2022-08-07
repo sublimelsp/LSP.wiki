@@ -11,15 +11,23 @@
         - ✅ Include text
     - ✅ didClose
 - ✅ completion
+    - ✅ snippet support
+    - ❌ commit characters support
+    - ✅ documentation (both static and from completionItem/resolve)
+    - ✅ deprecated support
+    - ❌ preselect support
+    - ✅ tag support
+    - ❌ insertReplace support [#1413](https://github.com/sublimelsp/LSP/issues/1413), [#1809](https://github.com/sublimelsp/LSP/pull/1809)
+    - ✅ resolve support (detail, documentation, additionalTextEdits)
     - ✅ insertText
+    - ✅ labelDetails support
+    - ❌ context support
     - ✅ textEdit
     - ❌ prefix filter textEdit
-    - ✅ documentation (both static and from completionItem/resolve)
     - ✅ Run command after inserting completion
-    - ❌ insertReplaceEdit [#1413](https://github.com/sublimelsp/LSP/issues/1413), [#1809](https://github.com/sublimelsp/LSP/pull/1809)
 - ✅ hover
 - ✅ signatureHelp
-    - ❌ context
+    - ✅ context support
 - ✅ declaration
     - ✅ link support
 - ✅ definition
