@@ -57,7 +57,7 @@
 - ❌ callHierarchy [#1429](https://github.com/sublimelsp/LSP/issues/1429)
 - ✅ semanticTokens ([sublimehq/sublime_text#817](https://github.com/sublimehq/sublime_text/issues/817))
 - ❌ typeHierarchy
-- ❌ inlineHint [#1746](https://github.com/sublimelsp/LSP/issues/1746)
+- ✅ inlineHint
 - ❌ diagnostic (Pull Diagnostics)
 
 ## Workspace Capabilities
@@ -76,7 +76,7 @@
 - ✅ semanticTokens (refresh)
 - ✅ codeLens (refresh)
 - ❌ fileOperations
-- ❌ inlayHint (refresh)
+- ✅ inlayHint (refresh)
 - ❌ diagnostics (workspace diagnostic request)
 
 ## Window Capabilities
