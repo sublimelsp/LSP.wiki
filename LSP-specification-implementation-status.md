@@ -17,7 +17,7 @@
     - ✅ deprecated support
     - ❌ preselect support
     - ✅ tag support
-    - ❌ insertReplace support [#1413](https://github.com/sublimelsp/LSP/issues/1413), [#1809](https://github.com/sublimelsp/LSP/pull/1809)
+    - ✅ insertReplace support
     - ✅ resolve support (detail, documentation, additionalTextEdits)
     - ✅ insertText
     - ✅ labelDetails support
@@ -45,6 +45,7 @@
 - ✅ documentLink
     - ✅ resolve
 - ✅ colorProvider
+    - ❌ colorPresentation
     - ❌ color picker [#1291](https://github.com/sublimelsp/LSP/issues/1291)
 - ✅ formatting
 - ✅ rangeFormatting
