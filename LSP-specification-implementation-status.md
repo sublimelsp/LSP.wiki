@@ -45,7 +45,7 @@
 - ✅ documentLink
     - ✅ resolve
 - ✅ colorProvider
-    - ❌ colorPresentation
+    - ✅ colorPresentation
     - ❌ color picker [#1291](https://github.com/sublimelsp/LSP/issues/1291)
 - ✅ formatting
 - ✅ rangeFormatting
