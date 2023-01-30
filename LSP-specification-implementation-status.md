@@ -55,9 +55,9 @@
 - ❌ foldingRange [sublimehq/sublime_text#3389](https://github.com/sublimehq/sublime_text/issues/3389)
 - ✅ selectionRange
 - ❌ linkedEditingRange
-- ❌ callHierarchy [#1429](https://github.com/sublimelsp/LSP/issues/1429)
+- ✅ callHierarchy
 - ✅ semanticTokens ([sublimehq/sublime_text#817](https://github.com/sublimehq/sublime_text/issues/817))
-- ❌ typeHierarchy
+- ✅ typeHierarchy
 - ✅ inlineHint
 - ❌ diagnostic (Pull Diagnostics)
 
