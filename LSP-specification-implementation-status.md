@@ -59,7 +59,7 @@
 - ✅ semanticTokens ([sublimehq/sublime_text#817](https://github.com/sublimehq/sublime_text/issues/817))
 - ✅ typeHierarchy
 - ✅ inlineHint
-- ❌ diagnostic (Pull Diagnostics)
+- ✅ diagnostic (Pull Diagnostics)
 
 ## Workspace Capabilities
 
@@ -79,6 +79,7 @@
 - ❌ fileOperations
 - ✅ inlayHint (refresh)
 - ❌ diagnostics (workspace diagnostic request)
+- ✅ diagnostics (refresh)
 
 ## Window Capabilities
 
