@@ -78,7 +78,7 @@
 - ✅ codeLens (refresh)
 - ❌ fileOperations
 - ✅ inlayHint (refresh)
-- ❌ diagnostics (workspace diagnostic request)
+- ✅ diagnostics (workspace diagnostic request)
 - ✅ diagnostics (refresh)
 
 ## Window Capabilities
