@@ -49,10 +49,11 @@
     - ❌ color picker [#1291](https://github.com/sublimelsp/LSP/issues/1291)
 - ✅ formatting
 - ✅ rangeFormatting
+    - ✅ rangesSupport
 - ❌ onTypeFormatting
 - ✅ rename
 - ✅ publishDiagnostics
-- ❌ foldingRange [sublimehq/sublime_text#3389](https://github.com/sublimehq/sublime_text/issues/3389)
+- ✅ foldingRange (partly supported, no fold buttons in the gutter: [sublimehq/sublime_text#3389](https://github.com/sublimehq/sublime_text/issues/3389))
 - ✅ selectionRange
 - ❌ linkedEditingRange
 - ✅ callHierarchy
