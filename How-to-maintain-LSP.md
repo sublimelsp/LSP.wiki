@@ -1,3 +1,5 @@
+# How to make LSP releases?
+
 1. Create new messages file.
 2. Run `./release.py` build.
 
