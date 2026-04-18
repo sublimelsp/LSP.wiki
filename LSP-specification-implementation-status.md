@@ -50,7 +50,7 @@
 - ✅ formatting
 - ✅ rangeFormatting
     - ✅ rangesSupport
-- ❌ onTypeFormatting
+- ✅ onTypeFormatting
 - ✅ rename
 - ✅ publishDiagnostics
 - ✅ foldingRange (partly supported, no fold buttons in the gutter: [sublimehq/sublime_text#3389](https://github.com/sublimehq/sublime_text/issues/3389))
@@ -89,7 +89,3 @@
     - ❌ cancel
 - ✅ showMessage
 - ✅ showDocument
-
-## Dynamic Registration
-
-✅ Fully implemented
