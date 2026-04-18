@@ -40,9 +40,12 @@
 - ✅ documentHighlight
 - ✅ documentSymbol
 - ✅ codeAction
+    - ✅ data support
+    - ✅ isPreferred support
     - ✅ resolve
-- ✅ codeLens (*only when backed by a helper package*)
+- ✅ codeLens
 - ✅ documentLink
+    - ✅ tooltip support
     - ✅ resolve
 - ✅ colorProvider
     - ✅ colorPresentation
@@ -53,14 +56,20 @@
 - ✅ onTypeFormatting
 - ✅ rename
 - ✅ publishDiagnostics
-- ✅ foldingRange (partly supported, no fold buttons in the gutter: [sublimehq/sublime_text#3389](https://github.com/sublimehq/sublime_text/issues/3389))
+- ✅ diagnostic (Pull Diagnostics)
+    - ✅ relatedDocument support
+    - ✅ relatedInformation support
+    - ✅ tag support
+    - ✅ codeDescription support
+    - ✅ markupMessage support
+    - ✅ data support
 - ✅ selectionRange
+- ✅ foldingRange (only partly supported, no fold buttons in the gutter: [sublimehq/sublime_text#3389](https://github.com/sublimehq/sublime_text/issues/3389))
 - ❌ linkedEditingRange
 - ✅ callHierarchy
 - ✅ semanticTokens ([sublimehq/sublime_text#817](https://github.com/sublimehq/sublime_text/issues/817))
 - ✅ typeHierarchy
 - ✅ inlineHint
-- ✅ diagnostic (Pull Diagnostics)
 
 ## Workspace Capabilities
 
