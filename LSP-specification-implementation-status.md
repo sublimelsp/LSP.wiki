@@ -78,6 +78,9 @@
     - ✅ documentChanges
     - ❌ resourceOperations
     - ❌ failureHandling
+    - ✅ changeAnnotationSupport
+    - ✅ metadataSupport
+    - ✅ snippetEditSupport
 - ✅ didChangeConfiguration
 - ❌ didChangeWatchedFiles [#892](https://github.com/sublimelsp/LSP/issues/892), [sublimehq/sublime_text#2669](https://github.com/sublimehq/sublime_text/issues/2669)
 - ✅ symbol
