@@ -8,9 +8,9 @@
     - [x] rename
     - [x] delete
   - [x] failureHandling (abort)
-  - [x] normalizesLineEndings (true)
+  - [x] normalizesLineEndings
   - [x] changeAnnotationSupport
-    - [x] groupsOnLabel (false)
+    - [ ] groupsOnLabel
   - [x] metadataSupport
   - [x] snippetEditSupport
 - [x] didChangeConfiguration
