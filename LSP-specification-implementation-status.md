@@ -1,103 +1,226 @@
-## Text Document Capabilities
-
-- ✅ synchronization
-    - ✅ didOpen
-    - ✅ didChange
-        - ✅ Full text sync
-        - ✅ Incremental text sync
-    - ✅ willSave
-    - ✅ willSaveWaitUntil
-    - ✅ didSave
-        - ✅ Include text
-    - ✅ didClose
-- ✅ completion
-    - ✅ snippet support
-    - ❌ commit characters support
-    - ✅ documentation (both static and from completionItem/resolve)
-    - ✅ deprecated support
-    - ❌ preselect support
-    - ✅ tag support
-    - ✅ insertReplace support
-    - ✅ resolve support (detail, documentation, additionalTextEdits)
-    - ✅ insertText
-    - ✅ labelDetails support
-    - ❌ context support
-    - ✅ textEdit
-    - ❌ prefix filter textEdit
-    - ✅ Run command after inserting completion
-- ✅ hover
-- ✅ signatureHelp
-    - ✅ context support
-- ✅ declaration
-    - ✅ link support
-- ✅ definition
-    - ✅ link support
-- ✅ typeDefinition
-    - ✅ link support
-- ✅ implementation
-    - ✅ link support
-- ✅ references
-- ✅ documentHighlight
-- ✅ documentSymbol
-- ✅ codeAction
-    - ✅ data support
-    - ✅ isPreferred support
-    - ✅ resolve
-- ✅ codeLens
-- ✅ documentLink
-    - ✅ tooltip support
-    - ✅ resolve
-- ✅ colorProvider
-    - ✅ colorPresentation
-    - ❌ color picker [#1291](https://github.com/sublimelsp/LSP/issues/1291)
-- ✅ formatting
-- ✅ rangeFormatting
-    - ✅ rangesSupport
-- ✅ onTypeFormatting
-- ✅ rename
-- ✅ publishDiagnostics
-- ✅ diagnostic (Pull Diagnostics)
-    - ✅ relatedDocument support
-    - ✅ relatedInformation support
-    - ✅ tag support
-    - ✅ codeDescription support
-    - ✅ markupMessage support
-    - ✅ data support
-- ✅ selectionRange
-- ✅ foldingRange (only partly supported, no fold buttons in the gutter: [sublimehq/sublime_text#3389](https://github.com/sublimehq/sublime_text/issues/3389))
-- ❌ linkedEditingRange
-- ✅ callHierarchy
-- ✅ semanticTokens ([sublimehq/sublime_text#817](https://github.com/sublimehq/sublime_text/issues/817))
-- ✅ typeHierarchy
-- ✅ inlineHint
-
 ## Workspace Capabilities
 
-- ✅ applyEdit
-- ✅ workspaceEdit
-    - ✅ documentChanges
-    - ❌ resourceOperations
-    - ❌ failureHandling
-    - ✅ changeAnnotationSupport
-    - ✅ metadataSupport
-    - ✅ snippetEditSupport
-- ✅ didChangeConfiguration
-- ❌ didChangeWatchedFiles [#892](https://github.com/sublimelsp/LSP/issues/892), [sublimehq/sublime_text#2669](https://github.com/sublimehq/sublime_text/issues/2669)
-- ✅ symbol
-- ✅ executeCommand
-- ✅ workspaceFolders
-- ✅ configuration
-- ✅ semanticTokens (refresh)
-- ✅ codeLens (refresh)
-- ❌ fileOperations
-- ✅ inlayHint (refresh)
-- ✅ diagnostics (workspace diagnostic request)
-- ✅ diagnostics (refresh)
+- [x] applyEdit
+- [x] workspaceEdit
+  - [x] documentChanges
+  - [x] resourceOperations
+    - [x] create
+    - [x] rename
+    - [x] delete
+  - [x] failureHandling (abort)
+  - [x] normalizesLineEndings (true)
+  - [x] changeAnnotationSupport
+    - [x] groupsOnLabel (false)
+  - [x] metadataSupport
+  - [x] snippetEditSupport
+- [x] didChangeConfiguration
+  - [x] dynamicRegistration
+- [x] didChangeWatchedFiles (requires [LSP-file-watcher-chokidar](https://github.com/sublimelsp/LSP-file-watcher-chokidar) or [LSP-file-watcher-rust](https://github.com/sublimelsp/LSP-file-watcher-rust))
+  - [x] dynamicRegistration
+  - [x] relativePatternSupport
+- [x] symbol
+  - [x] dynamicRegistration
+  - [x] symbolKind
+  - [x] tagSupport
+  - [x] resolveSupport (location.range)
+- [x] executeCommand
+  - [x] dynamicRegistration
+- [x] workspaceFolders
+- [x] configuration
+- [x] semanticTokens
+  - [x] refreshSupport
+- [x] codeLens
+  - [x] refreshSupport
+- [x] fileOperations
+  - [x] dynamicRegistration
+  - [ ] didCreate
+  - [ ] willCreate
+  - [x] didRename
+  - [x] willRename
+  - [ ] didDelete
+  - [ ] willDelete
+- [ ] inlineValue
+  - [ ] refreshSupport
+- [x] inlayHint
+  - [x] refreshSupport
+- [x] diagnostic
+  - [x] refreshSupport
+- [ ] foldingRange
+  - [ ] refreshSupport
+- [x] textDocumentContent
+  - [x] dynamicRegistration
+
+
+## Text Document Capabilities
+
+- [x] synchronization
+  - [x] dynamicRegistration
+  - [x] willSave
+  - [x] willSaveWaitUntil
+  - [x] didSave
+- [ ] filters
+  - [ ] relativePatternSupport
+- [x] completion
+  - [x] dynamicRegistration
+  - [x] completionItem
+    - [x] snippetSupport
+    - [ ] commitCharactersSupport
+    - [x] documentationFormat
+      - [x] plaintext
+      - [x] markdown
+    - [x] deprecatedSupport
+    - [ ] preselectSupport
+    - [x] tagSupport
+    - [x] insertReplaceSupport
+    - [x] resolveSupport (detail, documentation, additionalTextEdits)
+    - [x] insertTextModeSupport (adjustIndentation)
+    - [x] labelDetailsSupport
+  - [x] completionItemKind
+  - [ ] contextSupport
+  - [x] insertTextMode (adjustIndentation)
+  - [x] completionList
+    - [x] itemDefaults (editRange, insertTextFormat, data)
+    - [ ] applyKindSupport
+- [x] hover
+  - [x] dynamicRegistration
+  - [x] contentFormat
+    - [x] plaintext
+    - [x] markdown
+- [x] signatureHelp
+  - [x] dynamicRegistration
+  - [x] signatureInformation
+    - [x] documentationFormat
+      - [x] plaintext
+      - [x] markdown
+    - [x] parameterInformation
+      - [x] labelOffsetSupport
+    - [x] activeParameterSupport
+    - [x] noActiveParameterSupport
+  - [x] contextSupport
+- [x] declaration
+  - [x] dynamicRegistration
+  - [x] linkSupport
+- [x] definition
+  - [x] dynamicRegistration
+  - [x] linkSupport
+- [x] typeDefinition
+  - [x] dynamicRegistration
+  - [x] linkSupport
+- [x] implementation
+  - [x] dynamicRegistration
+  - [x] linkSupport
+- [x] references
+  - [x] dynamicRegistration
+- [x] documentHighlight
+  - [x] dynamicRegistration
+- [x] documentSymbol
+  - [x] dynamicRegistration
+  - [x] symbolKind
+  - [x] hierarchicalDocumentSymbolSupport
+  - [x] tagSupport
+  - [ ] labelSupport
+- [x] codeAction
+  - [x] dynamicRegistration
+  - [x] codeActionLiteralSupport
+  - [x] isPreferredSupport
+  - [ ] disabledSupport
+  - [x] dataSupport
+  - [x] resolveSupport (edit)
+  - [ ] honorsChangeAnnotations
+  - [ ] documentationSupport
+  - [ ] tagSupport
+- [x] codeLens
+  - [x] dynamicRegistration
+  - [x] resolveSupport (command)
+- [x] documentLink
+  - [x] dynamicRegistration
+  - [x] tooltipSupport
+- [x] colorProvider
+  - [x] dynamicRegistration
+- [x] formatting
+  - [x] dynamicRegistration
+- [x] rangeFormatting
+  - [x] dynamicRegistration
+  - [x] rangesSupport
+- [x] onTypeFormatting
+  - [x] dynamicRegistration
+- [x] rename
+  - [x] dynamicRegistration
+  - [x] prepareSupport
+  - [x] prepareSupportDefaultBehavior (Identifier)
+  - [x] honorsChangeAnnotations
+- [x] publishDiagnostics
+  - [x] relatedInformation
+  - [x] tagSupport
+  - [x] versionSupport
+  - [x] codeDescriptionSupport
+  - [x] dataSupport
+- [x] foldingRange (no support to display fold buttons in the gutter)
+  - [x] dynamicRegistration
+  - [ ] rangeLimit
+  - [ ] lineFoldingOnly
+  - [x] foldingRangeKind
+  - [ ] foldingRange
+    - [ ] collapsedText
+- [x] selectionRange
+  - [x] dynamicRegistration
+- [ ] linkedEditingRange
+  - [ ] dynamicRegistration
+- [x] callHierarchy
+  - [x] dynamicRegistration
+- [x] semanticTokens
+  - [x] dynamicRegistration
+  - [x] requests
+    - [x] range
+    - [x] full
+      - [x] delta
+  - [x] tokenTypes
+  - [x] tokenModifiers
+  - [x] formats
+    - [x] relative
+  - [ ] overlappingTokenSupport
+  - [x] multilineTokenSupport
+  - [ ] serverCancelSupport
+  - [x] augmentsSyntaxTokens
+- [ ] moniker
+  - [ ] dynamicRegistration
+- [x] typeHierarchy
+  - [x] dynamicRegistration
+- [ ] inlineValue
+  - [ ] dynamicRegistration
+- [x] inlayHint
+  - [x] dynamicRegistration
+  - [x] resolveSupport (textEdits, label.command)
+- [x] diagnostic
+  - [x] dynamicRegistration
+  - [x] relatedDocumentSupport
+  - [x] relatedInformation
+  - [x] tagSupport
+  - [x] codeDescriptionSupport
+  - [x] markupMessageSupport
+  - [x] dataSupport
+- [ ] inlineCompletion
+  - [ ] dynamicRegistration
+
 
 ## Window Capabilities
 
-- ✅ workDoneProgress
-    - ✅ create
-    - ❌ cancel
-- ✅ showMessage
-- ✅ showDocument
+- [x] workDoneProgress (no support for `window/workDoneProgress/cancel` notification)
+- [x] showMessage
+  - [x] messageActionItem
+    - [x] additionalPropertiesSupport
+- [x] showDocument
+  - [x] support
+
+
+## General Capabilities
+
+- [x] staleRequestSupport
+  - [x] cancel
+  - [ ] retryOnContentModified
+- [x] regularExpressions
+  - [x] engine (ECMAScript)
+- [x] markdown
+  - [x] parser (marko / Python-Markdown)
+  - [ ] allowedTags
+- [x] positionEncodings (utf-16)
