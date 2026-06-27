@@ -128,7 +128,7 @@
   - [x] resolveSupport (edit)
   - [ ] honorsChangeAnnotations
   - [ ] documentationSupport
-  - [ ] tagSupport
+  - [x] tagSupport
 - [x] codeLens
   - [x] dynamicRegistration
   - [x] resolveSupport (command)
